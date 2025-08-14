@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio background</title>
+    <style>
+        body{
+            background-image: url(imagens/espaco.jpg);
+            background-attachment: scroll;
+            background-size: cover;
+        }
+
+        #dentro{
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        background-attachment: scroll;
+        }
+    </style>
+</head>
+<body>
+<div id="fora">
+    <div id="dentro">
+        <img src="imagens/astronauta.png" alt="astronauta">
+    </div>
+</div>
+    
+</body>
+</html>

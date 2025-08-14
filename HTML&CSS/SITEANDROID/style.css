@@ -1,0 +1,176 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee+Spice&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Space+Grotesk:wght@300..700&family=Yellowtail&display=swap');
+
+@font-face {
+    font-family: 'Minha fonte';
+    src: url(pacote/fontes/idroid.otf);
+}
+
+:root{/*Seleção de cores e fontes para facilitar a manutenção do projeto*/
+    --cor0:#ffffff;
+    --cor1:#43d38e;
+    --cor2:#169859;
+    --cor3:#086d3c;
+    --cor4:#000000;
+    --fonte0:'Bebas Neue', cursive;
+    --fonte1:'Minha fonte', sans-serif;
+    --fonte2: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color:var(--cor1);
+    margin: 0;
+    padding: 0;
+}
+
+header{/*cabeçalho da pagina*/
+      height: 170px;
+      width: 100%;
+      background-image: linear-gradient(360deg, #086d3c, #169859, #43d38e);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+}
+
+nav a {/*Modificação dos link do menu*/
+    text-align: left;
+    color:var(--cor0);
+    text-decoration: none;
+    margin-right: 10px;/*espaçamento entre os links*/
+    font-family: var(--fonte2)
+}
+
+nav{/*caixa de menu*/
+    height: 30px;
+    box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.103), -5px 5px 4px rgba(0, 0, 0, 0.103) ;
+    background-color: var(--cor3);
+    padding-left: 10px;
+}
+
+main{/*caixa geral de conteudo*/
+    width: 800px;
+    margin: auto;/*centralização das margens da caixa geral de conteudo*/
+    background-color: var(--cor0);
+    padding: 20px;
+    box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.103), -5px 5px 4px rgba(0, 0, 0, 0.103) ;
+}
+
+div.video{ /*caixa para o fundo do video*/
+    position: relative; /*vai variar a caixa de acordo com a tela*/
+    background-color: var(--cor3);
+    height: 0;
+    margin-left: -20px;/*Ocupa toda a lateral a esquerda da div*/
+    margin-right: -20px;/*Ocupa toda a lateral a direita da div*/
+    margin-bottom: 15px;
+    padding-bottom: 59%;
+}
+
+div.video > iframe{/*vamos configurar a posição do link iframe na caixa div*/
+    position: absolute;/*Aqui vai manter a posição fixa do video dentro da div*/
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+section#extra{
+background-color:var(--cor0);
+}
+
+aside{
+    background-color: var(--cor1);
+    margin: 20px 30px;
+    border-radius: 10px 30px;/*Curvatura da caixa*/
+    box-shadow: 3px 5px 3px rgba(0, 0, 0, 0.103);
+}
+
+p.extra{/*posicionamento do texto da caixa extra*/
+padding-left: 10px;
+padding-right: 10px;
+}
+
+p#rodapeextra{/*foi criado um rodape na caixa extra*/
+    padding-left: 10px;/*posicionamento e centralização do texto*/
+    padding-right: 10px;
+    padding-bottom: 20px;
+}
+
+footer{/*rodape pagina*/
+    background-color: var(--cor3);
+    color: var(--cor0);
+    height: 30px;
+}
+
+p#textorodape{/*texto rodape*/
+    text-align: center;
+    font-family:var(--fonte2);
+    font-size: 16px;
+}
+
+h1{/*titulos gerais*/
+    font-family: var(--fonte1);
+    color: var(--cor3);
+    font-size: 35px;
+}
+
+h1#titulocabeçalho{/*titulo cabeçalho da pagina*/
+     color: var(--cor0);
+     font-size: 50px;
+     font-family: var(--fonte0);
+     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.564);/*texto com sombreamento*/
+}
+
+h1#Extra{/*titulo da caixa de extras*/
+    font-family: var(--fonte2);
+    color: var(--cor0);
+    background-color: var(--cor2);
+    font-size: 20px;
+    height: 30px;
+    padding-top: 10px;
+    padding-left: 15px;
+    border-radius: 10px 30px 0px 0px;/*caixa com curvatura*/
+}
+
+p{
+    font-family: var(--fonte2);
+    text-align: justify;
+    font-size: 16px;
+    text-indent: 20px;/*recuo da primeira linha do paragrafo*/
+}
+
+p#textocabeçalho{/*texto especial do cabeçalho*/
+    text-align: center;
+    font-family: var(--fonte2);
+    color:var(--cor0);
+    font-size: 20px;
+}
+
+h2{
+    color: var(--cor2);
+    font-family:var(--fonte1);
+    background-image: linear-gradient(90deg,#43d38e, white );/*efeito degrade no fundo do titulo 2*/
+    font-size: 25px;
+    padding-left: 10px;
+}
+
+a.android{/*link da pagina da historia do android*/
+    color:var(--cor1);
+    text-decoration: none;
+}
+
+a.androids{/*Link da pagina android*/
+    color: var(--cor0);
+    text-decoration: none;
+}
+
+a{/*Links gerais*/
+    color: var(--cor4);
+    text-decoration: none;
+}
+
+ul{/*lista não ordenadas*/
+    list-style-type: '\2714\0020\0020';
+    columns: 2;/*Dividir a lista em duas colunas*/
+    list-style-position: inside;/*Marcado exibido na parte interna da caixa que contem a lista*/
+}
